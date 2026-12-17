@@ -1,0 +1,40 @@
+﻿Rx-自媒体工作台 2.8.2  |  Third-party notices
+
+Video support uses separate, unmodified programs distributed inside the desktop executable.
+yt-dlp 2026.12.12 Windows bundle (GPLv3+), FFmpeg and FFprobe N-130073-g2a475454f8-20261216
+(LGPLv3 build, FFmpeg developers), Deno v2.9.9 (MIT, Deno contributors).
+See COMPONENTS.txt, SOURCES.txt and the complete accompanying licenses in
+RxEngines after first use, or in the video component notices supplied with the package.
+https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+https://github.com/FFmpeg/FFmpeg/tree/2a475454f8
+https://github.com/denoland/deno/tree/v2.9.9
+Skills are presented using public skills.sh metadata and descriptive excerpts.
+No third-party skill instructions are installed or executed.
+
+The browser locator, per-browser profile paths and basic launch argument
+builder in Browser.cs are adapted to C# from musechrome/store.py, MuseChrome.
+https://github.com/xiaoyaodev/musechrome/blob/1793991b572721630222d49bc841776806703057/musechrome/store.py
+Changes include validation, Windows directory and policy checks, fixed
+platform home pages and removal of unrelated configuration options.
+
+MIT License
+
+Copyright (c) 2026 xiaoyaodev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

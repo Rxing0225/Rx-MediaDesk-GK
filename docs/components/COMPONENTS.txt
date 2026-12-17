@@ -1,0 +1,10 @@
+﻿Local video tools for the Windows x64 desktop build. No local browser cookies, plugins, or configuration are included.
+yt-dlp standalone release 2026.12.12 (standalone distribution with bundled components, GPLv3+, see GPLv3.txt). 
+Source and build instructions https://github.com/yt-dlp/yt-dlp/tree/2026.12.12
+Source release https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.tar.gz
+FFmpeg and FFprobe with shared libav* and libsw* libraries. FFmpeg N-130073-g2a475454f8-20261216, copyright FFmpeg developers. LGPL v3. No modifications.
+https://github.com/FFmpeg/FFmpeg/tree/2a475454f8
+https://github.com/FFmpeg-Builds/FFmpeg-Builds
+Deno v2.9.9, MIT license. Source https://github.com/denoland/deno/tree/v2.9.9
+The distribution files are unmodified. To rebuild the application with replacement binaries, replace the corresponding files in the engine archive and regenerate engine.sha256 with the procedure in README.md.
+See SOURCES.txt for original binary URLs and SHA-256 values.

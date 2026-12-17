@@ -1,0 +1,9 @@
+https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip
+sha256:efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade
+v2.9.9
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl-shared.zip
+sha256:4dd8bd2dea38f64be3b7ece7ff8c162d9aadfe0334d60306da68d357199e2af6
+latest
+https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe
+sha256:4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6
+2026.12.12
